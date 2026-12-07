@@ -1,0 +1,5 @@
+# Non-Dynamic Partitions (Physical)
+/dev/block/bootdevice/by-name/system        /system         ext4    ro,barrier=1,discard                                flags=display="System";backup=1
+/dev/block/bootdevice/by-name/system        /system_image   emmc    defaults                                            flags=display="System Image";backup=1;flashimg=1
+/dev/block/bootdevice/by-name/vendor        /vendor         ext4    ro,barrier=1,discard                                flags=display="Vendor";backup=1
+/dev/block/bootdevice/by-name/vendor        /vendor_image   emmc    defaults                                            flags=display="Vendor Image";backup=1;flashimg=1
